@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню ресторану</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f8f8f8;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #555;
+            padding: 10px;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+        }
+        .section {
+            background-color: #d9edf7;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        td.name {
+            font-weight: bold;
+        }
+        td.price {
+            text-align: right;
+        }
+        .special {
+            background-color: #ffeb3b;
+            font-weight: bold;
+        }
+        .note {
+            font-size: 0.9em;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <h1>Меню ресторану</h1>
+    <table>
+        <tr class="section">
+            <td colspan="3">Сніданок</td>
+        </tr>
+        <tr>
+            <th>Назва страви</th>
+            <th>Опис</th>
+            <th>Ціна</th>
+        </tr>
+        <tr>
+            <td class="name">Омлет з овочами</td>
+            <td>З помідорами, перцем та цибулею (вегетаріанське)</td>
+            <td class="price">80 грн</td>
+        </tr>
+        <tr class="special">
+            <td class="name">Французькі тости зі спеціальним соусом</td>
+            <td>Спеціальна пропозиція дня</td>
+            <td class="price">120 грн</td>
+        </tr>
+        <tr>
+            <td class="name">Йогурт з фруктами</td>
+            <td>Сезонні фрукти, без глютену</td>
+            <td class="price">70 грн</td>
+        </tr>
+
+        <tr class="section">
+            <td colspan="3">Обід</td>
+        </tr>
+        <tr>
+            <th>Назва страви</th>
+            <th>Опис</th>
+            <th>Ціна</th>
+        </tr>
+        <tr>
+            <td class="name">Суп-пюре з гарбуза</td>
+            <td>Легкий та корисний (вегетаріанське)</td>
+            <td class="price">90 грн</td>
+        </tr>
+        <tr class="special">
+            <td class="name">Стейк зі спеціальним маринадом</td>
+            <td>Спеціальна акція дня</td>
+            <td class="price">250 грн</td>
+        </tr>
+        <tr>
+            <td class="name">Салат Цезар</td>
+            <td>З куркою, сиром Пармезан та домашньою заправкою</td>
+            <td class="price">130 грн</td>
+        </tr>
+
+        <tr class="section">
+            <td colspan="3">Вечеря</td>
+        </tr>
+        <tr>
+            <th>Назва страви</th>
+            <th>Опис</th>
+            <th>Ціна</th>
+        </tr>
+        <tr>
+            <td class="name">Паста з грибами</td>
+            <td>Кремовий соус, печериці (вегетаріанське)</td>
+            <td class="price">150 грн</td>
+        </tr>
+        <tr class="special">
+            <td class="name">Лосось на грилі зі спеціями</td>
+            <td>Рекомендована вечеря дня</td>
+            <td class="price">280 грн</td>
+        </tr>
+        <tr>
+            <td class="name">Овочеве рагу</td>
+            <td>Сезонні овочі, без алергенів</td>
+            <td class="price">110 грн</td>
+        </tr>
+    </table>
+    <p class="note">* Примітки: (вегетаріанське) – без м’яса; без глютену – підходить для людей з алергією на глютен.</p>
+</body>
+</html>
